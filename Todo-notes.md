@@ -1,6 +1,7 @@
 Pending potential name change - unsure 100% yet curr or v2
 
 Fix
+R Async func instead of calling API each time 
 R changes -> g
 P cycler inac period -> act = extend
 ^ collec period -> more reasonable dur
@@ -14,6 +15,8 @@ Cmd name in footer
 Revamp help/BL
 
 Todo - lower pr
+Disable commands
+Wrong channel -> nothing or msg
 !! Bot controls -> reboot prefix etc
 Proper permissions -> BL etc
 
