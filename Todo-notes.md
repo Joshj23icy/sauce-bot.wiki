@@ -12,6 +12,7 @@ Fix messy stringify chains -> map
 
 Revamp
 Cmd count -> info
+Sys usage from info -> hw/sys maybe
 Cmd name in footer
 Revamp help/BL
 Winston logging
