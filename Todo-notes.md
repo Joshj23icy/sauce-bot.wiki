@@ -9,6 +9,8 @@ Fix sauce cmd; write wrapper if needed
 Per server BL -> also per sever reset
 Look into faster reaction adding 
 Fix messy stringify chains -> map
+ Per server bl-> guild id+ items -> auto add guild id when doing BL -> same with r
+ Pls -> pull from discord message too
 
 Revamp
 Cmd count -> info
@@ -23,3 +25,10 @@ Wrong channel -> nothing or msg
 !! Bot controls -> reboot prefix etc
 Proper permissions -> BL etc
 
+Modules enable/disable
+ - Sauce
+- Moderation
+- Music
+- Etc
+ Gitbook docs -> gh sauce help
+ Curr page from footer -> main body(pages -> curr page)
