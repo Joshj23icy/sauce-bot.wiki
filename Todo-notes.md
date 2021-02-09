@@ -8,6 +8,7 @@ P cycler inac period -> act = extend
 Fix sauce cmd; write wrapper if needed
 Per server BL -> also per sever reset
 Look into faster reaction adding 
+Fix messy stringify chains -> map
 
 Revamp
 Cmd count -> info
