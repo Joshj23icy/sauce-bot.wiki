@@ -14,6 +14,7 @@ Revamp
 Cmd count -> info
 Cmd name in footer
 Revamp help/BL
+Winston logging
 
 Todo - lower pr
 Disable commands
