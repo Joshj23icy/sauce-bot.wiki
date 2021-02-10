@@ -11,7 +11,7 @@ P cycler inac period -> act = extend <br>
 bl permission only ^^ continuation <br>
 Look into faster reaction adding <br>
 Fix messy stringify chains -> map <br>
-~~ Per server bl-> guild id+ items ->  auto add guild id when doing BL -> same with r~~ <br>
+~~Per server bl-> guild id+ items ->  auto add guild id when doing BL -> same with r~~ <br>
  Pls -> pull from discord message too <br>
 
 Revamp <br>
