@@ -1,4 +1,6 @@
-Name change for v2; split into full bot. <br>
+~~Name change for v2; split into full bot.~~ <br>
+^^ repo already made; when sauce is "done" move to new bot
+
 
 Fix<br>
 R Async func instead of calling API each time <br>
