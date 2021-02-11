@@ -15,10 +15,11 @@ Fix messy stringify chains -> map <br>
  Pls -> pull from discord message too <br>
 
 Revamp <br>
-Cmd count -> info <br>
+Clean up index
+~~Cmd count -> info~~ <br>
 Sys usage from info -> hw/sys maybe <br>
 ~~Cmd name in footer~~ <br>
-Revamp help/BL(embeds) <br>
+Revamp help/~~BL(embeds)~~partial <br>
 Winston logging <br> 
 single embed function instead of multiple <br>
 
